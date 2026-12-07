@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Ritik2973/DSA/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Ritik2973/DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Ritik2973/DSA/tree/master/0046-permutations) |
+| [0053-maximum-subarray](https://github.com/Ritik2973/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Ritik2973/DSA/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Ritik2973/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Ritik2973/DSA/tree/master/0078-subsets) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Ritik2973/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ritik2973/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Ritik2973/DSA/tree/master/0392-is-subsequence) |
 ## Greedy
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Ritik2973/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Ritik2973/DSA/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ritik2973/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 ## Counting
