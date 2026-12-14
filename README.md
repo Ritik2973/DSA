@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Ritik2973/DSA/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Ritik2973/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Ritik2973/DSA/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/Ritik2973/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Ritik2973/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Ritik2973/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ritik2973/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Ritik2973/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Ritik2973/DSA/tree/master/0016-3sum-closest) |
+| [0056-merge-intervals](https://github.com/Ritik2973/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Ritik2973/DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Ritik2973/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Ritik2973/DSA/tree/master/0217-contains-duplicate) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Ritik2973/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Ritik2973/DSA/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
