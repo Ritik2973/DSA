@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Ritik2973/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Ritik2973/DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Ritik2973/DSA/tree/master/0367-valid-perfect-square) |
+| [0509-fibonacci-number](https://github.com/Ritik2973/DSA/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ritik2973/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Ritik2973/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bit Manipulation
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Ritik2973/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0231-power-of-two](https://github.com/Ritik2973/DSA/tree/master/0231-power-of-two) |
 | [0394-decode-string](https://github.com/Ritik2973/DSA/tree/master/0394-decode-string) |
+| [0509-fibonacci-number](https://github.com/Ritik2973/DSA/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Ritik2973/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## String
 |  |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Ritik2973/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ritik2973/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Ritik2973/DSA/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Ritik2973/DSA/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ritik2973/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 ## Greedy
 |  |
@@ -500,4 +503,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Ritik2973/DSA/tree/master/0547-number-of-provinces) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Ritik2973/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
