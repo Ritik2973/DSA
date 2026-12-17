@@ -1,4 +1,3 @@
-
 class Solution {
     public boolean isBipartite(int[][] graph) {
         int n = graph.length;
@@ -19,10 +18,7 @@ class Solution {
                 }
             }
         }return true;
-    }public boolean dfs(int node, int col,
-                       ArrayList<ArrayList<Integer>> adj,
-                       int[] color) {
-
+    }public boolean dfs(int node, int col, ArrayList<ArrayList<Integer>> adj,int[] color){
         color[node] = col;
         for (int neighbor : adj.get(node)) {
             if (color[neighbor] == -1) {
@@ -36,3 +32,4 @@ class Solution {
         }return true;
     }
 }
+
