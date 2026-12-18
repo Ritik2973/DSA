@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Ritik2973/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Ritik2973/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ritik2973/DSA/tree/master/0503-next-greater-element-ii) |
+| [0561-array-partition](https://github.com/Ritik2973/DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Ritik2973/DSA/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Ritik2973/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/Ritik2973/DSA/tree/master/0682-baseball-game) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ritik2973/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Ritik2973/DSA/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Ritik2973/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [0561-array-partition](https://github.com/Ritik2973/DSA/tree/master/0561-array-partition) |
 | [0922-sort-array-by-parity-ii](https://github.com/Ritik2973/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ritik2973/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1094-car-pooling](https://github.com/Ritik2973/DSA/tree/master/1094-car-pooling) |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Ritik2973/DSA/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/Ritik2973/DSA/tree/master/0402-remove-k-digits) |
+| [0561-array-partition](https://github.com/Ritik2973/DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Ritik2973/DSA/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/Ritik2973/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ritik2973/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -572,4 +575,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Ritik2973/DSA/tree/master/0802-find-eventual-safe-states) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Ritik2973/DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
