@@ -13,7 +13,7 @@ class Solution {
         // Backtrack
         al.remove(al.size() - 1);
 
-        // Exclude current element
+        // Exclde current element
         find(arr, idx + 1, al);
     }
 
