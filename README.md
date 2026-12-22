@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Ritik2973/DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ritik2973/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/Ritik2973/DSA/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/Ritik2973/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Ritik2973/DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Ritik2973/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Ritik2973/DSA/tree/master/0242-valid-anagram) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Ritik2973/DSA/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Ritik2973/DSA/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Ritik2973/DSA/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/Ritik2973/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Ritik2973/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Ritik2973/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Ritik2973/DSA/tree/master/0055-jump-game) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Ritik2973/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Ritik2973/DSA/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/Ritik2973/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Ritik2973/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Ritik2973/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Ritik2973/DSA/tree/master/0088-merge-sorted-array) |
@@ -263,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ritik2973/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ritik2973/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/Ritik2973/DSA/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/Ritik2973/DSA/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Ritik2973/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ritik2973/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Ritik2973/DSA/tree/master/0169-majority-element) |
