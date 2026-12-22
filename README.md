@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Ritik2973/DSA/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Ritik2973/DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Ritik2973/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Ritik2973/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Ritik2973/DSA/tree/master/0231-power-of-two) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Ritik2973/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Ritik2973/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Ritik2973/DSA/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/Ritik2973/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Ritik2973/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Ritik2973/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ritik2973/DSA/tree/master/0084-largest-rectangle-in-histogram) |
